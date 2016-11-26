@@ -1,0 +1,1 @@
+Here a list of external resources used in this project is supposed to be created.
